@@ -612,7 +612,7 @@ $('#qNext')?.addEventListener('click', () => {
   const msg = qs === 5 ? 'Квартира ваша. Хозяин доволен. Tablo цел.' : qs >= 3 ? 'Почти. Хозяин приедет один раз, а не каждую неделю.' : 'Хозяин приедет с отвёрткой. Но это лечится.';
   res.innerHTML = `<div class="score">${qs}/5</div><p class="dry" style="font-size:1.25rem">${msg}</p>
     <p>Это была <b>одна</b> тема. На платформе их 131 — и каждая уже разложена по уровням.</p>
-    <a class="btn btn--buy" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener" data-cta="quiz">ОТКРЫТЬ ОСТАЛЬНЫЕ 130 — $30 <span>→</span></a>
+    <a class="btn btn--buy" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener" data-cta="quiz">ОТКРЫТЬ ОСТАЛЬНЫЕ 130 — 30 € <span>→</span></a>
     <p><button class="say" id="qAgain">Пройти ещё раз</button></p>`;
   $('#qAgain').onclick = () => { qi = qs = 0; res.hidden = true; ['#qText', '#qOpts', '#qFb'].forEach(s => ($(s).hidden = false)); renderQ(); };
   if (qs >= 3) burst(qs === 5 ? 180 : 90);

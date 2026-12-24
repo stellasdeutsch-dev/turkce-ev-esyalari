@@ -119,7 +119,8 @@ mark{background:none;color:inherit}
 .btn--sm{padding:.7em 1.1em;font-size:.92rem;margin-top:.6em}
 .btn:hover{transform:translate(-2px,-2px)}
 .btn:active{transform:translate(2px,2px);box-shadow:0 0 0 #111}
-.btn--buy{background:var(--yellow);color:#111;font:800 1.02rem/1 var(--f-label);letter-spacing:.04em;box-shadow:6px 6px 0 #111;padding:1.1em 1.5em;width:100%;position:relative;overflow:hidden}
+.btn--buy{background:var(--yellow);color:#111;font:800 1.02rem/1 var(--f-label);letter-spacing:.04em;box-shadow:6px 6px 0 #111;padding:1.1em 1em;white-space:nowrap;width:100%;position:relative;overflow:hidden}
+@media (max-width:350px){.btn--buy{white-space:normal}}
 .btn--buy::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%);translate:-120% 0;animation:shine 3.2s ease-in-out infinite}
 @keyframes shine{60%,100%{translate:120% 0}}
 .btn--buy span{transition:translate .2s}
